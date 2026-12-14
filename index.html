@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Softoin premium PCs and 2-in-1 devices.">
+    <title>Softoin Technology</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body id="top">
+    <div data-header></div>
+
+    <main>
+        <section class="container hero">
+            <div>
+                <span class="eyebrow">AI-ready technology</span>
+                <h1>Technology that feels effortless.</h1>
+                <p class="hero-copy">Thoughtfully designed Softoin computers bring performance, clarity and flexibility to your everyday.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#products">Explore products</a>
+                    <a class="button button-secondary" href="#solutions">See solutions</a>
+                </div>
+            </div>
+            <div class="hero-visual" aria-label="Softoin laptop with a blue Windows-inspired wallpaper">
+                <div class="hero-device"></div>
+            </div>
+        </section>
+
+        <section class="section" id="products">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">Shop</span>
+                        <h2>Made for every day</h2>
+                    </div>
+                    <a class="button button-secondary" href="#products">View all</a>
+                </div>
+                <div class="product-grid" data-products>
+                    <p>Loading products...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="solutions">
+            <div class="container">
+                <div class="feature-band">
+                    <article class="feature">
+                        <span class="feature-number">01</span>
+                        <h3>For learning</h3>
+                        <p>Portable, reliable technology for classrooms and campus projects.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="feature-number">02</span>
+                        <h3>For creating</h3>
+                        <p>Powerful displays and devices for design, code and content.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="feature-number">03</span>
+                        <h3>For growing</h3>
+                        <p>Connected solutions that help people and teams move forward.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div data-footer></div>
+
+    <dialog class="modal" data-auth-modal>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Your account</h2>
+                <button class="close-button" type="button" data-close-modal aria-label="Close">×</button>
+            </div>
+            <div class="auth-tabs">
+                <button class="auth-tab active" type="button" data-auth-tab="login">Sign in</button>
+                <button class="auth-tab" type="button" data-auth-tab="register">Create account</button>
+            </div>
+            <form class="auth-form" data-auth-form>
+                <label data-name-field hidden>
+                    Name
+                    <input type="text" data-name maxlength="80" autocomplete="name">
+                </label>
+                <label>
+                    Email
+                    <input type="email" data-email required autocomplete="email">
+                </label>
+                <label>
+                    Password
+                    <input type="password" data-password required minlength="8" autocomplete="current-password">
+                </label>
+                <button class="button" type="submit">Continue</button>
+                <p class="form-message" data-form-message></p>
+            </form>
+        </div>
+    </dialog>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
